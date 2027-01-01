@@ -24,6 +24,7 @@ My coding solutions — auto-pushed by CodePush
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/omeshhpatel/LEETCODE-PROBLEMS/tree/master/0001-two-sum) |
 | [0133-clone-graph](https://github.com/omeshhpatel/LEETCODE-PROBLEMS/tree/master/0133-clone-graph) |
 ## Breadth-First Search
 |  |
@@ -32,6 +33,7 @@ My coding solutions — auto-pushed by CodePush
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/omeshhpatel/LEETCODE-PROBLEMS/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/omeshhpatel/LEETCODE-PROBLEMS/tree/master/0011-container-with-most-water) |
 ## Two Pointers
 |  |

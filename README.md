@@ -6,10 +6,12 @@ My coding solutions — auto-pushed by CodePush
 ## Depth-First Search
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/omeshhpatel/LEETCODE-PROBLEMS/tree/master/0133-clone-graph) |
 | [1192-critical-connections-in-a-network](https://github.com/omeshhpatel/LEETCODE-PROBLEMS/tree/master/1192-critical-connections-in-a-network) |
 ## Graph Theory
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/omeshhpatel/LEETCODE-PROBLEMS/tree/master/0133-clone-graph) |
 | [1192-critical-connections-in-a-network](https://github.com/omeshhpatel/LEETCODE-PROBLEMS/tree/master/1192-critical-connections-in-a-network) |
 ## Biconnected Component
 |  |
@@ -19,4 +21,12 @@ My coding solutions — auto-pushed by CodePush
 |  |
 | ------- |
 | [1192-critical-connections-in-a-network](https://github.com/omeshhpatel/LEETCODE-PROBLEMS/tree/master/1192-critical-connections-in-a-network) |
+## Hash Table
+|  |
+| ------- |
+| [0133-clone-graph](https://github.com/omeshhpatel/LEETCODE-PROBLEMS/tree/master/0133-clone-graph) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0133-clone-graph](https://github.com/omeshhpatel/LEETCODE-PROBLEMS/tree/master/0133-clone-graph) |
 <!---LeetCode Topics End-->

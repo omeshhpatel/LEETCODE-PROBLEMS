@@ -8,3 +8,6 @@ All solved problems organized by pattern/category.
 
 ## Graphs
 - [Clone Graph](./LeetCode/Medium/Clone%20Graph) - *Medium*
+
+## Arrays & Hashing
+- [Container With Most Water](./LeetCode/Medium/Container%20With%20Most%20Water) - *Medium*

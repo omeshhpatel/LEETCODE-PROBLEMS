@@ -10,4 +10,5 @@ All solved problems organized by pattern/category.
 - [Clone Graph](./LeetCode/Medium/Clone%20Graph) - *Medium*
 
 ## Arrays & Hashing
+- [Two Sum](./LeetCode/Easy/Two%20Sum) - *Easy*
 - [Container With Most Water](./LeetCode/Medium/Container%20With%20Most%20Water) - *Medium*

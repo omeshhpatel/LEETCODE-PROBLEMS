@@ -29,4 +29,16 @@ My coding solutions — auto-pushed by CodePush
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/omeshhpatel/LEETCODE-PROBLEMS/tree/master/0133-clone-graph) |
+## Array
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/omeshhpatel/LEETCODE-PROBLEMS/tree/master/0011-container-with-most-water) |
+## Two Pointers
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/omeshhpatel/LEETCODE-PROBLEMS/tree/master/0011-container-with-most-water) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/omeshhpatel/LEETCODE-PROBLEMS/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->

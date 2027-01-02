@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Longest Substring Without Repeating Characters](./LeetCode/Medium/Longest%20Substring%20Without%20Repeating%20Characters) - *Medium*
 - [Critical Connections in a Network](./LeetCode/Hard/Critical%20Connections%20in%20a%20Network) - *Hard*
 
 ## Graphs
